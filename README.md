@@ -56,6 +56,9 @@ Latency baseline (one query): total 7.9 s (embed 1.4 s, search 1.9 s, LLM 4.5 s)
 
 ## Results across phases
 
+
+
+
 | Metric | Baseline | + Rerank | + Cache | + Guardrails |
 |---|---|---|---|---|
 | Faithfulness | TBD | TBD | TBD | TBD |

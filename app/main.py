@@ -10,7 +10,7 @@ app = FastAPI(title="FaultSense Copilot")
 
 class Ask(BaseModel):
     question: str
-    mode: str = "hybrid"
+    mode : str = "hybrid_semantic"
     k: int = 5
     vendor: Optional[str] = None
     doc_type: Optional[str] = None
@@ -19,6 +19,8 @@ class Ask(BaseModel):
 def ask(req: Ask):
     t = time.perf_counter()
     hits, rt = retrieve(req.question, req.mode, req.k, req.vendor, req.doc_type)
+    if req.mode not in ("keyword", "vector", "hybrid", "hybrid_semantic"):
+        req.mode = "hybrid_semantic"
     g = generate(req.question, hits)
     used = sorted({int(n) for n in re.findall(r"\[(\d+)\]", g["answer"])})
     valid = [n for n in used if 1 <= n <= len(hits)]

@@ -18,15 +18,19 @@ def _filter(**kv):
     return " and ".join(parts) or None
 
 def retrieve(query, mode="hybrid", k=5, vendor=None, doc_type=None):
-    """mode: keyword | vector | hybrid. Returns (hits, timings_ms)."""
+    """mode: keyword | vector | hybrid | hybrid_semantic. Returns (hits, timings_ms)."""
     kw = dict(select=FIELDS, top=k, filter=_filter(vendor=vendor, doc_type=doc_type))
     t0 = time.perf_counter()
-    if mode in ("vector", "hybrid"):
+    if mode in ("vector", "hybrid", "hybrid_semantic"):
         vec = embed_query(query)
         kw["vector_queries"] = [VectorizedQuery(vector=vec, k_nearest_neighbors=50, fields="vector")]
     t1 = time.perf_counter()
-    if mode in ("keyword", "hybrid"):
+    if mode in ("keyword", "hybrid", "hybrid_semantic"):
         kw["search_text"] = query
-    hits = [{**{f: r[f] for f in FIELDS}, "score": r["@search.score"]} for r in sc.search(**kw)]
+    if mode == "hybrid_semantic":
+        kw["query_type"] = "semantic"
+        kw["semantic_configuration_name"] = "sem-config"
+    hits = [{**{f: r[f] for f in FIELDS}, "score": r["@search.score"],
+             "reranker_score": r.get("@search.reranker_score")} for r in sc.search(**kw)]
     t2 = time.perf_counter()
     return hits, {"embed_ms": round((t1 - t0) * 1000), "search_ms": round((t2 - t1) * 1000)}

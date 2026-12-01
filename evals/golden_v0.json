@@ -1,0 +1,322 @@
+[
+  {
+    "question": "On a Siemens S7-1200 high-speed counter (HSC_Period), what input bit must be TRUE for the counter to actually count pulses, and what happens when it is FALSE?",
+    "answer_notes": "The EnHSC input enables counting when TRUE; when FALSE the HSC is disabled and does not count pulses.",
+    "chunk_id": "siemens_s71200_system_manual_en-US-432",
+    "source": "siemens s71200_system_manual_en-US.pdf",
+    "page": 486,
+    "doc_type": "manual"
+  },
+  {
+    "question": "For documentation, what patent numbers are listed in the provided reference list (from the 5,493,192 entry through the last entry)?",
+    "answer_notes": "It\u2019s a sequence of U.S. patent numbers starting at 5,493,192 and ending at 6,382,012, including all the comma-formatted numbers shown in between.",
+    "chunk_id": "Fanuc_Robot_Series_R-30iB_Mate___Mate_Plus_Maintenance_Manua-4",
+    "source": "Fanuc Robot Series R-30iB Mate + Mate Plus Maintenance Manual.pdf",
+    "page": 4,
+    "doc_type": "manual"
+  },
+  {
+    "question": "In STEP 7 for a Siemens S7-1200 web server project, what values do you set for the HTML directory, default HTML page, and application name to add the \u201cRemote Wind Turbine Monitor\u201d user-defined page for the wind turbine controller?",
+    "answer_notes": "Point the HTML directory to the full path of the folder containing the start page, set the default page filename to WindTurbine.html, and (optionally) set the application name to \u201cRemote Wind Turbine Monitor\u201d (or any chosen name).",
+    "chunk_id": "siemens_s71200_system_manual_en-US-723",
+    "source": "siemens s71200_system_manual_en-US.pdf",
+    "page": 824,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On the drive\u2019s analog output AO1, how do you switch it into a manual forced-output mode and what parameter supplies the forced value?",
+    "answer_notes": "Set AO1 force selection to 1 to override normal mode, and AO1 will output the value set in parameter 13.13 (AO1 forced value).",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-197",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 253,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On the drive, if parameter 31.23 (Wiring or earth fault) is set to \"Fault\", what happens when the input power leads are mistakenly connected to the motor output terminals?",
+    "answer_notes": "With 31.23 set to Fault, the drive will trip and show fault 3181 (Wiring or earth fault) when incorrect power/motor cable connections are detected.",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-296",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 353,
+    "doc_type": "manual"
+  },
+  {
+    "question": "For the Heine Resistors GmbH GWHS braking resistor used with SINAMICS parts 6SL3210/6SL3211 (1PB21/1PC22 series) on a 1\u2011phase 200\u2013240 VAC drive, what is the maximum switching load rating of the thermostatic (NC) contact?",
+    "answer_notes": "The thermostatic switch is an NC contact rated for a maximum of 250 VAC at 2.5 A (same across the listed GWHS variants).",
+    "chunk_id": "Siemens_SINAMICS_S120_diagnostics_manual-92",
+    "source": "Siemens SINAMICS S120 diagnostics manual.pdf",
+    "page": 187,
+    "doc_type": "manual"
+  },
+  {
+    "question": "When configuring Fieldbus Adapter A on the drive, what happens to the next data parameter if you assign a 32-bit item (like a 32-bit control word or reference) to one of the FBA A data in/out slots?",
+    "answer_notes": "Selecting any 32-bit value in an FBA A data in (52.xx) or data out (53.xx) parameter consumes two consecutive parameters, and the following parameter is automatically reserved.",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-385",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 433,
+    "doc_type": "manual"
+  },
+  {
+    "question": "In a Siemens S7-1200 PROFINET shared I-device setup across Controller1 and Controller2 projects, what should you do in each project after changing the I-device transfer areas (such as their number or size)?",
+    "answer_notes": "Re-export the I-device as a GSD file and re-install that GSD in every project that uses the shared I-device, ensuring only one IO controller is assigned access to each transfer area.",
+    "chunk_id": "siemens_s71200_system_manual_en-US-603",
+    "source": "siemens s71200_system_manual_en-US.pdf",
+    "page": 673,
+    "doc_type": "manual"
+  },
+  {
+    "question": "For a Siemens 3SK1120 Advanced basic unit (3SK1120-xAB40) safety relay, what Performance Level/Category and SIL claim can you achieve when it\u2019s run without device connectors, and how does that differ between E01/V1.0.0 and E02/V1.1.0 devices?",
+    "answer_notes": "Without device connectors, E02/V1.1.0 (and later, from E02) can reach up to PL e/Cat. 4 per ISO 13849-1 or SILCL 3 per IEC 62061, while E01/V1.0.0 is limited to up to PL c/Cat. 2 or SILCL 2.",
+    "chunk_id": "Siemens_SIRIUS_3SK_safety_relay_manual-34",
+    "source": "Siemens SIRIUS 3SK safety relay manual.pdf",
+    "page": 79,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On the drive, when Start mode is set to constant pre-magnetizing time, which parameter sets that magnetization delay and what safety concern is noted if it\u2019s too short?",
+    "answer_notes": "Parameter 21.02 (Magnetization time) defines the fixed pre-magnetizing duration; the drive will start after that time even if magnetization is incomplete, so it must be long enough to achieve full magnetization/break-away torque (typically at least the rotor time constant).",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-237",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 293,
+    "doc_type": "manual"
+  },
+  {
+    "question": "In the Siemens S7-1200 Programmable Controller System Manual (V4.7, 12/2024), which installation topic covers how to handle inductive loads when wiring I/O?",
+    "answer_notes": "The installation section lists an \"inductive loads\" guideline topic, referenced on page 59.",
+    "chunk_id": "siemens_s71200_system_manual_en-US-1184",
+    "source": "siemens s71200_system_manual_en-US.pdf",
+    "page": 1304,
+    "doc_type": "manual"
+  },
+  {
+    "question": "Grundfos CR/CRI/CRN \u0441\u043e\u0440\u0493\u044b\u043b\u0430\u0440\u044b \u04af\u0448\u0456\u043d \u041a\u0435\u0434\u0435\u043d \u043e\u0434\u0430\u0493\u044b\u043d\u044b\u04a3 \u049b\u0430\u043d\u0434\u0430\u0439 \u0442\u0435\u0445\u043d\u0438\u043a\u0430\u043b\u044b\u049b \u0440\u0435\u0433\u043b\u0430\u043c\u0435\u043d\u0442\u0442\u0435\u0440\u0456 \u0431\u043e\u0439\u044b\u043d\u0448\u0430 \u0441\u04d9\u0439\u043a\u0435\u0441\u0442\u0456\u043a \u0440\u0430\u0441\u0442\u0430\u043b\u0493\u0430\u043d?",
+    "answer_notes": "CR, CRI, CRN \u0441\u043e\u0440\u0493\u044b\u043b\u0430\u0440\u044b TR TS 004/2011 (\u0442\u04e9\u043c\u0435\u043d \u0432\u043e\u043b\u044c\u0442\u0442\u044b \u0436\u0430\u0431\u0434\u044b\u049b \u049b\u0430\u0443\u0456\u043f\u0441\u0456\u0437\u0434\u0456\u0433\u0456), TR TS 010/2011 (\u043c\u0430\u0448\u0438\u043d\u0430\u043b\u0430\u0440 \u043c\u0435\u043d \u0436\u0430\u0431\u0434\u044b\u049b \u049b\u0430\u0443\u0456\u043f\u0441\u0456\u0437\u0434\u0456\u0433\u0456) \u0436\u04d9\u043d\u0435 TR TS 020/2011 (\u044d\u043b\u0435\u043a\u0442\u0440\u043e\u043c\u0430\u0433\u043d\u0438\u0442\u0442\u0456\u043a \u04af\u0439\u043b\u0435\u0441\u0456\u043c\u0434\u0456\u043b\u0456\u043a) \u0442\u0430\u043b\u0430\u043f\u0442\u0430\u0440\u044b\u043d\u0430 \u0441\u04d9\u0439\u043a\u0435\u0441 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043a\u0430\u0442\u0442\u0430\u043b\u0493\u0430\u043d.",
+    "chunk_id": "Grundfos_CR_pump_installation_operating_instructions-75",
+    "source": "Grundfos CR pump installation operating instructions.pdf",
+    "page": 45,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On the drive\u2019s motor overload protection, which standards define the overload \u201cclass\u201d test point, and what multiple of the configured trip current is used for that test in each standard?",
+    "answer_notes": "The overload class is based on trip time at 7.2\u00d7 the trip level per IEC 60947-4-1 and at 6\u00d7 the trip level per NEMA ICS 2.",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-153",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 203,
+    "doc_type": "manual"
+  },
+  {
+    "question": "In the PID controller settings, what causes the controller output to be held constant when using Set 1 deadband, and what parameter sets how long the feedback must stay in that band before it happens?",
+    "answer_notes": "When process feedback enters the Set 1 deadband range (40.39), a timer starts and if it stays within the band longer than the deadband delay (40.40), the PID output is frozen until feedback leaves the deadband.",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-352",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 404,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On a Siemens S7-1200 using the CM/CB 1241 PtP legacy interface, what does the RCV_CFG instruction do to any messages already queued in the communication module when you execute it?",
+    "answer_notes": "RCV_CFG dynamically configures the serial receiver start/end-of-message conditions, and when executed it discards any queued messages in the CM or CB.",
+    "chunk_id": "siemens_s71200_system_manual_en-US-882",
+    "source": "siemens s71200_system_manual_en-US.pdf",
+    "page": 992,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On a Siemens S7-1200 using the MB_SERVER Modbus TCP block, what should you set QB_Start and QB_Count to if you only want a client to be able to read output bytes QB10 through QB17?",
+    "answer_notes": "Set QB_Start to 10 and QB_Count to 8 so only QB10\u2013QB17 are readable.",
+    "chunk_id": "siemens_s71200_system_manual_en-US-818",
+    "source": "siemens s71200_system_manual_en-US.pdf",
+    "page": 919,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On a drive using torque limit set 2 (parameter 30.18 set to source 1), what happens if the selected input for parameter 30.21 (minimum torque 2 source) provides a positive torque value?",
+    "answer_notes": "For minimum torque 2, any positive value coming from the selected source is inverted before being applied as the limit.",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-286",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 344,
+    "doc_type": "manual"
+  },
+  {
+    "question": "When preparing a SIMATIC memory card for an S7-1200 CPU and reusing a card that already has a project or firmware on it, which existing file do you need to remove first, and which two hidden files must be left in place so the CPU can still use the card?",
+    "answer_notes": "Delete the existing \"S7_JOB.S7S\" before creating the protection-password file set, and do not remove the hidden \"__LOG__\" and \"crdinfo.bin\" files because the CPU requires them.",
+    "chunk_id": "siemens_s71200_system_manual_en-US-91",
+    "source": "siemens s71200_system_manual_en-US.pdf",
+    "page": 115,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On the drive, which parameter sets the speed value that the accel/decel ramp timing is based on (instead of the maximum speed setting), and what other scaling function does it provide for communications?",
+    "answer_notes": "Parameter 46.01 Speed scaling sets the reference maximum speed used for acceleration/deceleration ramp calculations (not parameter 30.12) and defines 16-bit scaling for speed-related values so the parameter value maps to 20000 in fieldbus.",
+    "chunk_id": "ABB_ACS580_firmware_manual_fault_tracing-371",
+    "source": "ABB ACS580 firmware manual fault tracing.pdf",
+    "page": 420,
+    "doc_type": "manual"
+  },
+  {
+    "question": "On a Siemens SINAMICS CU310-2 DP control unit, what happens to the digital outputs if the 24 VDC electronics supply at terminal X124 briefly drops out, and what must be connected at X124 to enable those outputs?",
+    "answer_notes": "Digital outputs only work when a 24 VDC supply is connected to X124; if that supply has momentary interruptions the outputs switch off and stay deactivated until the 24 V supply is restored.",
+    "chunk_id": "Siemens_SINAMICS_S120_diagnostics_manual-155",
+    "source": "Siemens SINAMICS S120 diagnostics manual.pdf",
+    "page": 299,
+    "doc_type": "manual"
+  },
+  {
+    "question": "Under OSHA 29 CFR 1910.147 lockout/tagout, what checks are required before a worker removes their lockout/tagout device and the machine is reenergized?",
+    "answer_notes": "Before removal, the worker must confirm the machine/components are intact with unnecessary items cleared and verify everyone is safely positioned away; after device removal but before reenergizing, the employer must ensure affected employees are notified that the devices are off and the machine can be reenergized.",
+    "chunk_id": "OSHA3120-5",
+    "source": "OSHA3120.pdf",
+    "page": 14,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "According to the NIOSH DSR machine safety research program plan described here, which five machine categories are planned to be the main focus over the next decade?",
+    "answer_notes": "The program\u2019s five priority machine types for the next decade are presses, forklifts, shears/slicers, saws, and tractors.",
+    "chunk_id": "NIOSH_machine_safety-15",
+    "source": "NIOSH machine safety.pdf",
+    "page": 11,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "In the December 5, 2010 in-tank precipitation facility lockout/tagout event, what problem did the construction worker discover during the zero-energy verification, and who was notified first?",
+    "answer_notes": "The worker saw that the wrong electrical lead had been lifted/taped and then tagged as part of the lockout, stopped the job, and immediately notified the shift manager.",
+    "chunk_id": "OSHA_1910_147__LOTO_-11",
+    "source": "OSHA 1910.147 (LOTO).pdf",
+    "page": 18,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "Before restarting equipment after maintenance under hazardous energy control procedures, who is permitted to remove the lockout/tagout devices and what condition must be met first?",
+    "answer_notes": "Only the workers who applied the locks/tags may remove them, and they can do so only after verifying all workers are clear of danger points (often via visual checks/searches and warnings before start-up).",
+    "chunk_id": "OSHA_Required_Training_-_Control_of_Hazardous_Energy___Cours-18",
+    "source": "OSHA Required Training - Control of Hazardous Energy _ Course.pdf",
+    "page": 21,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "During lockout/tagout servicing, what should an employee do if they see a machine already locked out\u2014are they allowed to try to start or energize it?",
+    "answer_notes": "Employees who notice equipment is locked out for maintenance must not attempt to start, energize, or use that machine.",
+    "chunk_id": "OSHA_Required_Training_-_Control_of_Hazardous_Energy___Cours-62",
+    "source": "OSHA Required Training - Control of Hazardous Energy _ Course.pdf",
+    "page": 84,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "Which types of safety sensors did Millard highlight in his robot safety research, and what additional research did he say was needed to better determine when a person is near a hazard?",
+    "answer_notes": "Millard discussed capacitance, infrared, ultrasonic, and microwave sensors, and called for research on expert systems to integrate sensor data plus higher-order sensor systems to give more accurate human-proximity information.",
+    "chunk_id": "NIOSH_machine_safety-12",
+    "source": "NIOSH machine safety.pdf",
+    "page": 9,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "In a lockout/tagout program, what should happen with personal locks and keys\u2014who keeps the key, when can a master key be used, and who is allowed to remove a lock after the job?",
+    "answer_notes": "Each worker is issued their own lock operated by a single key and keeps custody of that key; master keys are only for unusual situations when the worker is absent and must be kept under supervisory control with written procedures; the person who applied the lock is the one who removes it after the work is completed.",
+    "chunk_id": "OSHA_Required_Training_-_Control_of_Hazardous_Energy___Cours-17",
+    "source": "OSHA Required Training - Control of Hazardous Energy _ Course.pdf",
+    "page": 21,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "Based on Barnett\u2019s points on machine safeguarding, why might installing more guards, manuals, and warning signs still not reduce injuries if operators aren\u2019t properly trained?",
+    "answer_notes": "Barnett argued that good intentions and more guarding/warnings aren\u2019t sufficient because some workers can\u2019t read instructions yet can bypass or remove guards, so inadequate operator training and attention to human behavior can keep injury rates high.",
+    "chunk_id": "NIOSH_machine_safety-11",
+    "source": "NIOSH machine safety.pdf",
+    "page": 8,
+    "doc_type": "regulation"
+  },
+  {
+    "question": "According to CCPS/NFPA dust explosivity guidance, what KST cutoff puts a dust into the most explosive ST hazard class (ST-3)?",
+    "answer_notes": "NFPA dust hazard class ST-3 is the most explosive category and corresponds to KST values greater than 300 bar\u00b7m/s.",
+    "chunk_id": "Hayes_Report-16",
+    "source": "Hayes_Report.pdf",
+    "page": 39,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "What minimum ignition energy was measured for the dried slab dip dust cloud, and what everyday static electricity event is it compared to?",
+    "answer_notes": "Tests on dried slab dip dust reported an MIE of about 15 millijoules, roughly comparable to a static spark from a person walking on carpet and then touching a doorknob.",
+    "chunk_id": "csb_westreport-54",
+    "source": "csb_westreport.pdf",
+    "page": 69,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "For an industrial exhaust or pneumatic conveying duct system, what deposit thickness should trigger cleaning during inspections per FM Global guidance, and how often are those visual checks recommended?",
+    "answer_notes": "FM Global calls for quarterly visual inspections of ductwork/equipment/fire protection parts and cleaning when combustible deposits exceed 1/8 inch, with inspection frequency adjusted over a year to avoid exceeding 1/8 inch between cleanings.",
+    "chunk_id": "Didion_Milling_Report_for_Public_Release-69",
+    "source": "Didion_Milling_Report_for_Public_Release.pdf",
+    "page": 95,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "At Didion\u2019s mill, what gaps were identified in the emergency response plan for dealing with smoke or smoldering material when the fire source can\u2019t be found, including how workers should be alerted and when to shut down or evacuate?",
+    "answer_notes": "The plan lacked criteria for when an upset (smoldering/unidentified smoke) becomes an emergency, gave no clear actions if a fire can\u2019t be located, didn\u2019t define when to trigger shutdown or evacuation, had no emergency shutdown procedures for the process, and relied on radio communications even though not all workers had radios and there was no facility-wide alarm system.",
+    "chunk_id": "Didion_Milling_Report_for_Public_Release-135",
+    "source": "Didion_Milling_Report_for_Public_Release.pdf",
+    "page": 153,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "In an area above a ceiling with frequent polyethylene dust buildup (NFPA Group II, Class G), what minimum electrical equipment protection is required, and what type of electrical hardware was reportedly installed instead?",
+    "answer_notes": "With combustible polyethylene dust accumulation above the ceiling, code would require at least dust-tight electrical equipment, but West used general-purpose wiring, junction boxes, and light fixtures.",
+    "chunk_id": "csb_westreport-59",
+    "source": "csb_westreport.pdf",
+    "page": 76,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "In the Hayes Lemmerz International chip-melt dust collection setup, what could happen at the cyclone separator if the dust collector\u2019s filter cartridges get plugged and restrict airflow?",
+    "answer_notes": "Clogged dust-collector filters can reduce flow and cause air and fine dust to be forced out the bottom of the cyclone, where dust may ignite on hot aluminum or build up around the vortex box.",
+    "chunk_id": "Hayes_Report-7",
+    "source": "Hayes_Report.pdf",
+    "page": 20,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "According to NFPA 654 (2000), what dust explosion prevention steps should be taken in areas where combustible dust is handled, including how to deal with wall/ceiling penetrations and hidden spaces?",
+    "answer_notes": "NFPA 654 (2000) calls for separating dust-processing areas from others, sealing dust-tight penetrations in floors/walls/ceilings/partitions, and sealing spaces that can\u2019t be cleaned to keep dust from entering and accumulating.",
+    "chunk_id": "csb_westreport-46",
+    "source": "csb_westreport.pdf",
+    "page": 52,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "At Hayes Lemmerz International, what routine tasks on the aluminum melt furnace were reported to sometimes throw off burning embers that could get drawn into the dust collection airflow through nearby openings?",
+    "answer_notes": "Employees said periodic fluxing and drossing during normal furnace operation sometimes lofted burning embers, which could be pulled into the dust stream through openings at the bottom of the spark box and at an unused cyclone separator near the sidewell.",
+    "chunk_id": "Hayes_Report-23",
+    "source": "Hayes_Report.pdf",
+    "page": 53,
+    "doc_type": "incident_report"
+  },
+  {
+    "question": "On Work Order WO-2024-1478 for the Grundfos CR pump at Plant-2, what was identified as the root cause of the vibration/noise and reduced flow condition?",
+    "answer_notes": "The issue was attributed to early mechanical seal and impeller wear caused by abrasive particles in the process fluid, likely due to insufficient upstream filtration.",
+    "chunk_id": "09_maintenance_work_order-0",
+    "source": "09_maintenance_work_order.txt",
+    "page": 1,
+    "doc_type": "internal_record"
+  },
+  {
+    "question": "On work order WO-2024-0458 for the ABB ACS580 drive at Plant-2, what component was replaced to resolve the P001 overcurrent trips and what was the ABB part number?",
+    "answer_notes": "The fix was replacing four degraded DC bus capacitors with OEM parts, ABB part # ACS580-CAP-450V-470uF.",
+    "chunk_id": "17_maintenance_work_order-0",
+    "source": "17_maintenance_work_order.txt",
+    "page": 1,
+    "doc_type": "internal_record"
+  },
+  {
+    "question": "On Plant-1\u2019s Atlas Copco GA55 compressor work order MW-20240612-047, what fault code was confirmed on the onboard diagnostics and what component was replaced to fix it (include the part number)?",
+    "answer_notes": "The diagnostics showed fault code E13 for a pressure sensor malfunction, and the pressure sensor was replaced with an Atlas Copco OEM sensor, part number 1613 1234 00.",
+    "chunk_id": "26_maintenance_work_order-0",
+    "source": "26_maintenance_work_order.txt",
+    "page": 1,
+    "doc_type": "internal_record"
+  },
+  {
+    "question": "On work order WO-2024-0457 for the Siemens S7-1200 PLC at Plant-4, which breaker in Subpanel B was locked out to isolate power before opening the PLC enclosure?",
+    "answer_notes": "Main power to the PLC panel was isolated at Plant-4 Subpanel B using breaker #12, with LOTO applied after verifying zero voltage.",
+    "chunk_id": "21_maintenance_work_order-0",
+    "source": "21_maintenance_work_order.txt",
+    "page": 1,
+    "doc_type": "internal_record"
+  }
+]
